@@ -1,0 +1,33 @@
+# Pythongenerated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egginfo
+
+# Virtual environments
+.venv
+.ipynb_checkpoints
+.DS_Store
+.vscode/
+.direnv/
+.virtual_documents/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific 
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
